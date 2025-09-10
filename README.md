@@ -256,6 +256,12 @@ _Add-ons are developed and maintained under **[Hoppscotch Organization](https://
 - Web : [hoppscotch.io](https://hoppscotch.io)
 - Windows/Linux/macOS : [Desktop Apps](https://docs.hoppscotch.io/documentation/clients/desktop#download-hoppscotch-desktop-app)
 
+## Examples
+
+Check out our [examples folder](examples/) for sample API collections and usage patterns:
+
+- **[Echo API Example](examples/echo-api/)** - Simple GET request with timestamp variables and basic testing
+
 ## Usage
 
 1. Provide your API endpoint in the URL field
