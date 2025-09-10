@@ -251,6 +251,17 @@ _Add-ons are developed and maintained under **[Hoppscotch Organization](https://
 
 **For a complete list of features, please read our [documentation](https://docs.hoppscotch.io).**
 
+## **Examples**
+
+Get started quickly with these example collections:
+
+📋 **[Echo API Example](examples/collections/echo-api-example.json)** - A simple GET request to the Hoppscotch echo service with a pre-request script that sets a timestamp variable.
+
+To use these examples:
+1. Download the collection JSON file
+2. Import it into Hoppscotch using the Collections → Import feature
+3. Send the request to see it in action
+
 ## **Demo**
 
 - Web : [hoppscotch.io](https://hoppscotch.io)
