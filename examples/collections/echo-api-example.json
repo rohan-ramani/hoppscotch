@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "name": "Echo API Example",
+  "folders": [],
+  "requests": [
+    {
+      "v": "15",
+      "endpoint": "https://echo.hoppscotch.io",
+      "name": "Echo Request with Timestamp",
+      "params": [],
+      "headers": [
+        {
+          "key": "X-Timestamp",
+          "value": "<<timestamp>>",
+          "active": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "authType": "none",
+        "authActive": true
+      },
+      "preRequestScript": "// Set timestamp variable\nconst currentTime = Date.now();\npw.env.set(\"timestamp\", currentTime.toString());",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    }
+  ]
+}
